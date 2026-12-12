@@ -12,9 +12,7 @@
 
 ---
 
-I am a first-year master's student at the School of Software, Shandong University.
-
-My research interests include **event-based vision**, **VLM security**, and **mobile agents**. I am also interested in multi-agent systems, AI research assistants, and building practical tools that connect large language models with real-world workflows.
+I am a second-year Master’s student in the School of Software at Shandong University. My research focuses on multimodal vision, large-model safety, and vision–language models. I am also interested in on-device AI, embodied intelligence, and agents for games and industrial settings.
 
 <p>
   <img src="https://img.shields.io/badge/Event--based%20Vision-F3F4F6?style=flat-square&labelColor=111827&color=F3F4F6&logoColor=white" alt="Event-based Vision" />
